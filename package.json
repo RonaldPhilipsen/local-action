@@ -101,7 +101,7 @@
       "minimatch": "5.1.9"
     },
     "test-exclude": {
-      "glob": "15.0.0"
+      "glob": "15.0.2"
     }
   }
 }
